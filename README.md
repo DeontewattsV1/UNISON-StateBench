@@ -108,3 +108,17 @@ These are implementation claims; **none** is a new scientific discovery\. The pr
 ## License
 
 Repository root: MIT (see [LICENSE](LICENSE)). `guardian/` new source: Apache-2.0. Each directory under `sources/` keeps its own LICENSE; see [PROVENANCE.md](PROVENANCE.md) for the license review.
+
+
+## Consolidation update (December 29, 2026)
+
+Merged into this repository, preserving full history:
+
+- sources/SOVEREIGN-LATTICE-GOVCORE/ synced from DeontewattsV1/SOVEREIGN-LATTICE-GOVCORE main (b699bd2).
+- sources/AGI-CP/ synced from DeontewattsV1/AGI-CP main (acb3638). AGI-CP stays an active separate repository.
+- sources/traceability-matrix/ synced from DeontewattsV1/traceability-matrix main (c9d79e5). traceability-matrix stays an active separate repository.
+- sources/ALETHEIA-LATTICE/ added from DeontewattsV1/ALETHEIA-LATTICE main.
+
+Already present from the November 4, 2026 import, and unchanged on their default branches since then: sources/Linguistic-Encryption-System-Celestial-/, sources/AISoulFrameworkConcepts/, sources/Recognitive-field/, sources/celestial_agent_desktop_upgrade/, and sources/phaseform_runtime_package_v6/ (file copy only; phaseform history was not imported).
+
+Side branches with commits not on a source default branch were left on the source repositories and were not copied here.
